@@ -1,0 +1,82 @@
+﻿Analyzing download_me...                                        
+
+warning - Unused import: 'app_constants.dart' - lib\ai_price_service.dart:6:8 - unused_import
+  error - Undefined name 'AppConstants' - lib\home_screen.dart:111:38 - undefined_identifier
+  error - Undefined name 'AppConstants' - lib\home_screen.dart:112:38 - undefined_identifier
+  error - Undefined name 'AppConstants' - lib\home_screen.dart:113:34 - undefined_identifier
+  error - Undefined name 'AppConstants' - lib\home_screen.dart:134:31 - undefined_identifier
+  error - Undefined name 'AppConstants' - lib\home_screen.dart:135:31 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\home_screen.dart:311:20 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\home_screen.dart:322:28 - undefined_identifier
+  error - Undefined name 'AppStyles' - lib\home_screen.dart:330:28 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\home_screen.dart:345:34 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\home_screen.dart:351:40 - undefined_identifier
+  error - Undefined name 'AppStyles' - lib\home_screen.dart:358:46 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\home_screen.dart:360:50 - undefined_identifier
+  error - Undefined name 'AppStyles' - lib\home_screen.dart:362:46 - undefined_identifier
+  error - Undefined name 'GoogleFonts' - lib\home_screen.dart:369:38 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\home_screen.dart:372:40 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\home_screen.dart:411:18 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\home_screen.dart:412:28 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\home_screen.dart:426:34 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\home_screen.dart:427:35 - undefined_identifier
+  error - Undefined name 'AppStyles' - lib\home_screen.dart:436:30 - undefined_identifier
+  error - Invalid constant value - lib\home_screen.dart:455:61 - invalid_constant
+  error - Undefined name 'AppStyles' - lib\home_screen.dart:455:61 - undefined_identifier
+  error - The method 'animate' isn't defined for the type 'Padding' - lib\home_screen.dart:472:19 - undefined_method
+  error - The getter 'ms' isn't defined for the type 'int' - lib\home_screen.dart:472:47 - undefined_getter
+  error - Invalid constant value - lib\home_screen.dart:478:65 - invalid_constant
+  error - Undefined name 'AppStyles' - lib\home_screen.dart:478:65 - undefined_identifier
+  error - The method 'MarketFilterBar' isn't defined for the type '_HomeScreenState' - lib\home_screen.dart:479:26 - undefined_method
+  error - The method 'animate' isn't defined for the type 'Padding' - lib\home_screen.dart:483:19 - undefined_method
+  error - The getter 'ms' isn't defined for the type 'int' - lib\home_screen.dart:483:47 - undefined_getter
+  error - Invalid constant value - lib\home_screen.dart:493:73 - invalid_constant
+  error - Undefined name 'AppStyles' - lib\home_screen.dart:493:73 - undefined_identifier
+  error - Undefined name 'AppStyles' - lib\home_screen.dart:497:88 - undefined_identifier
+  error - Undefined name 'AppStyles' - lib\home_screen.dart:500:90 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\home_screen.dart:501:42 - undefined_identifier
+  error - The method 'animate' isn't defined for the type 'Padding' - lib\home_screen.dart:515:19 - undefined_method
+  error - The getter 'ms' isn't defined for the type 'int' - lib\home_screen.dart:515:47 - undefined_getter
+  error - The method 'animate' isn't defined for the type 'PriceTickerSection' - lib\home_screen.dart:523:19 - undefined_method
+  error - The getter 'ms' isn't defined for the type 'int' - lib\home_screen.dart:523:47 - undefined_getter
+  error - Invalid constant value - lib\home_screen.dart:529:54 - invalid_constant
+  error - Undefined name 'AppStyles' - lib\home_screen.dart:529:54 - undefined_identifier
+  error - Invalid constant value - lib\home_screen.dart:529:77 - invalid_constant
+  error - Undefined name 'AppStyles' - lib\home_screen.dart:529:77 - undefined_identifier
+  error - Undefined name 'AppStyles' - lib\home_screen.dart:530:85 - undefined_identifier
+  error - Invalid constant value - lib\home_screen.dart:535:65 - invalid_constant
+  error - Undefined name 'AppStyles' - lib\home_screen.dart:535:65 - undefined_identifier
+  error - The method 'animate' isn't defined for the type 'Padding' - lib\home_screen.dart:543:25 - undefined_method
+  error - The getter 'ms' isn't defined for the type 'int' - lib\home_screen.dart:543:80 - undefined_getter
+  error - Undefined name 'AppColors' - lib\home_screen.dart:561:16 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\home_screen.dart:573:57 - undefined_identifier
+  error - Invalid constant value - lib\home_screen.dart:579:56 - invalid_constant
+  error - Undefined name 'AppColors' - lib\home_screen.dart:579:56 - undefined_identifier
+  error - Undefined name 'AppColors' - lib\home_screen.dart:596:35 - undefined_identifier
+  error - Invalid constant value - lib\home_screen.dart:604:65 - invalid_constant
+  error - Undefined name 'AppColors' - lib\home_screen.dart:604:65 - undefined_identifier
+warning - Unused import: 'notification_service.dart' - lib\home_widgets.dart:8:8 - unused_import
+  error - Two keys in a constant map literal can't be equal - lib\l10n.dart:175:7 - equal_keys_in_const_map
+  error - Two keys in a constant map literal can't be equal - lib\l10n.dart:176:7 - equal_keys_in_const_map
+  error - Two keys in a constant map literal can't be equal - lib\l10n.dart:279:7 - equal_keys_in_const_map
+  error - Two keys in a constant map literal can't be equal - lib\l10n.dart:280:7 - equal_keys_in_const_map
+warning - Unused import: 'package:shared_preferences/shared_preferences.dart' - lib\notes_screen.dart:2:8 - unused_import
+warning - The '!' will have no effect because the receiver can't be null - lib\notes_screen.dart:57:19 - unnecessary_non_null_assertion
+warning - The declaration '_saveNotes' isn't referenced - lib\notes_screen.dart:70:16 - unused_element
+warning - The '!' will have no effect because the receiver can't be null - lib\notes_screen.dart:110:21 - unnecessary_non_null_assertion
+warning - The '!' will have no effect because the receiver can't be null - lib\notes_screen.dart:145:21 - unnecessary_non_null_assertion
+warning - The value of the local variable 'android' isn't used - lib\notification_service.dart:44:11 - unused_local_variable
+warning - The '!' will have no effect because the receiver can't be null - lib\profile_screen.dart:46:81 - unnecessary_non_null_assertion
+warning - The '!' will have no effect because the receiver can't be null - lib\profile_screen.dart:81:71 - unnecessary_non_null_assertion
+   info - 'Share' is deprecated and shouldn't be used. Use SharePlus instead - lib\settings_screen.dart:157:33 - deprecated_member_use
+   info - 'shareXFiles' is deprecated and shouldn't be used. Use SharePlus.instance.share() instead - lib\settings_screen.dart:157:39 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\settings_screen.dart:159:43 - use_build_context_synchronously
+   info - 'Share' is deprecated and shouldn't be used. Use SharePlus instead - lib\settings_screen.dart:163:33 - deprecated_member_use
+   info - 'share' is deprecated and shouldn't be used. Use SharePlus.instance.share() instead - lib\settings_screen.dart:163:39 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\settings_screen.dart:163:53 - use_build_context_synchronously
+   info - 'Share' is deprecated and shouldn't be used. Use SharePlus instead - lib\settings_screen.dart:168:31 - deprecated_member_use
+   info - 'share' is deprecated and shouldn't be used. Use SharePlus.instance.share() instead - lib\settings_screen.dart:168:37 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\settings_screen.dart:168:51 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\settings_screen.dart:236:31 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\settings_screen.dart:237:30 - use_build_context_synchronously
+

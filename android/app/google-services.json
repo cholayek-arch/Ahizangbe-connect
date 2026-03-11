@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "675101686831",
+    "project_id": "projet-marche",
+    "storage_bucket": "projet-marche.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:675101686831:android:516f8ea09b7f5f43165ada",
+        "android_client_info": {
+          "package_name": "com.example.download_me"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "675101686831-bid1db51n86kjmi58pd638ct3eav9un8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.download_me",
+            "certificate_hash": "2bfebf32ab7a050ee67d1da3895ba26295170bcb"
+          }
+        },
+        {
+          "client_id": "675101686831-mj5nkc62ts5cu0mce9a57d0ov52eu8tp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAwGKsRABcx0TvJBJ0qPrTTc9eN2MwJQw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "675101686831-mj5nkc62ts5cu0mce9a57d0ov52eu8tp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "675101686831-v0ean7dt8ke153l6pt5es6o1hdf7ls42.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.downloadMe"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

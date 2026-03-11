@@ -1,0 +1,158 @@
+﻿To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.14/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :gradle:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle:compileKotlin UP-TO-DATE
+> Task :gradle:compileJava NO-SOURCE
+> Task :gradle:compileGroovy NO-SOURCE
+> Task :gradle:pluginDescriptors UP-TO-DATE
+> Task :gradle:processResources UP-TO-DATE
+> Task :gradle:classes UP-TO-DATE
+> Task :gradle:jar UP-TO-DATE
+
+> Task :app:signingReport
+Variant: debug
+Config: debug
+Store: C:\Users\HP\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: CA:9F:6F:35:6B:F8:C5:D7:B0:6A:61:C0:CB:BE:CA:28
+SHA1: 2B:FE:BF:32:AB:7A:05:0E:E6:7D:1D:A3:89:5B:A2:62:95:17:0B:CB
+SHA-256: 5B:A9:45:03:40:93:1C:87:AB:29:CA:25:1C:70:4D:67:9A:01:02:1F:FA:C9:8C:BC:46:39:BE:62:83:E6:27:49
+Valid until: samedi 12 f├®vrier 2056
+----------
+Variant: release
+Config: debug
+Store: C:\Users\HP\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: CA:9F:6F:35:6B:F8:C5:D7:B0:6A:61:C0:CB:BE:CA:28
+SHA1: 2B:FE:BF:32:AB:7A:05:0E:E6:7D:1D:A3:89:5B:A2:62:95:17:0B:CB
+SHA-256: 5B:A9:45:03:40:93:1C:87:AB:29:CA:25:1C:70:4D:67:9A:01:02:1F:FA:C9:8C:BC:46:39:BE:62:83:E6:27:49
+Valid until: samedi 12 f├®vrier 2056
+----------
+Variant: profile
+Config: debug
+Store: C:\Users\HP\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: CA:9F:6F:35:6B:F8:C5:D7:B0:6A:61:C0:CB:BE:CA:28
+SHA1: 2B:FE:BF:32:AB:7A:05:0E:E6:7D:1D:A3:89:5B:A2:62:95:17:0B:CB
+SHA-256: 5B:A9:45:03:40:93:1C:87:AB:29:CA:25:1C:70:4D:67:9A:01:02:1F:FA:C9:8C:BC:46:39:BE:62:83:E6:27:49
+Valid until: samedi 12 f├®vrier 2056
+----------
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\HP\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: CA:9F:6F:35:6B:F8:C5:D7:B0:6A:61:C0:CB:BE:CA:28
+SHA1: 2B:FE:BF:32:AB:7A:05:0E:E6:7D:1D:A3:89:5B:A2:62:95:17:0B:CB
+SHA-256: 5B:A9:45:03:40:93:1C:87:AB:29:CA:25:1C:70:4D:67:9A:01:02:1F:FA:C9:8C:BC:46:39:BE:62:83:E6:27:49
+Valid until: samedi 12 f├®vrier 2056
+----------
+
+> Task :cloud_firestore:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\HP\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: CA:9F:6F:35:6B:F8:C5:D7:B0:6A:61:C0:CB:BE:CA:28
+SHA1: 2B:FE:BF:32:AB:7A:05:0E:E6:7D:1D:A3:89:5B:A2:62:95:17:0B:CB
+SHA-256: 5B:A9:45:03:40:93:1C:87:AB:29:CA:25:1C:70:4D:67:9A:01:02:1F:FA:C9:8C:BC:46:39:BE:62:83:E6:27:49
+Valid until: samedi 12 f├®vrier 2056
+----------
+
+> Task :firebase_auth:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\HP\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: CA:9F:6F:35:6B:F8:C5:D7:B0:6A:61:C0:CB:BE:CA:28
+SHA1: 2B:FE:BF:32:AB:7A:05:0E:E6:7D:1D:A3:89:5B:A2:62:95:17:0B:CB
+SHA-256: 5B:A9:45:03:40:93:1C:87:AB:29:CA:25:1C:70:4D:67:9A:01:02:1F:FA:C9:8C:BC:46:39:BE:62:83:E6:27:49
+Valid until: samedi 12 f├®vrier 2056
+----------
+
+> Task :firebase_core:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\HP\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: CA:9F:6F:35:6B:F8:C5:D7:B0:6A:61:C0:CB:BE:CA:28
+SHA1: 2B:FE:BF:32:AB:7A:05:0E:E6:7D:1D:A3:89:5B:A2:62:95:17:0B:CB
+SHA-256: 5B:A9:45:03:40:93:1C:87:AB:29:CA:25:1C:70:4D:67:9A:01:02:1F:FA:C9:8C:BC:46:39:BE:62:83:E6:27:49
+Valid until: samedi 12 f├®vrier 2056
+----------
+
+> Task :firebase_messaging:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\HP\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: CA:9F:6F:35:6B:F8:C5:D7:B0:6A:61:C0:CB:BE:CA:28
+SHA1: 2B:FE:BF:32:AB:7A:05:0E:E6:7D:1D:A3:89:5B:A2:62:95:17:0B:CB
+SHA-256: 5B:A9:45:03:40:93:1C:87:AB:29:CA:25:1C:70:4D:67:9A:01:02:1F:FA:C9:8C:BC:46:39:BE:62:83:E6:27:49
+Valid until: samedi 12 f├®vrier 2056
+----------
+
+> Task :flutter_local_notifications:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\HP\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: CA:9F:6F:35:6B:F8:C5:D7:B0:6A:61:C0:CB:BE:CA:28
+SHA1: 2B:FE:BF:32:AB:7A:05:0E:E6:7D:1D:A3:89:5B:A2:62:95:17:0B:CB
+SHA-256: 5B:A9:45:03:40:93:1C:87:AB:29:CA:25:1C:70:4D:67:9A:01:02:1F:FA:C9:8C:BC:46:39:BE:62:83:E6:27:49
+Valid until: samedi 12 f├®vrier 2056
+----------
+
+> Task :google_sign_in_android:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\HP\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: CA:9F:6F:35:6B:F8:C5:D7:B0:6A:61:C0:CB:BE:CA:28
+SHA1: 2B:FE:BF:32:AB:7A:05:0E:E6:7D:1D:A3:89:5B:A2:62:95:17:0B:CB
+SHA-256: 5B:A9:45:03:40:93:1C:87:AB:29:CA:25:1C:70:4D:67:9A:01:02:1F:FA:C9:8C:BC:46:39:BE:62:83:E6:27:49
+Valid until: samedi 12 f├®vrier 2056
+----------
+
+> Task :path_provider_android:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\HP\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: CA:9F:6F:35:6B:F8:C5:D7:B0:6A:61:C0:CB:BE:CA:28
+SHA1: 2B:FE:BF:32:AB:7A:05:0E:E6:7D:1D:A3:89:5B:A2:62:95:17:0B:CB
+SHA-256: 5B:A9:45:03:40:93:1C:87:AB:29:CA:25:1C:70:4D:67:9A:01:02:1F:FA:C9:8C:BC:46:39:BE:62:83:E6:27:49
+Valid until: samedi 12 f├®vrier 2056
+----------
+
+> Task :share_plus:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\HP\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: CA:9F:6F:35:6B:F8:C5:D7:B0:6A:61:C0:CB:BE:CA:28
+SHA1: 2B:FE:BF:32:AB:7A:05:0E:E6:7D:1D:A3:89:5B:A2:62:95:17:0B:CB
+SHA-256: 5B:A9:45:03:40:93:1C:87:AB:29:CA:25:1C:70:4D:67:9A:01:02:1F:FA:C9:8C:BC:46:39:BE:62:83:E6:27:49
+Valid until: samedi 12 f├®vrier 2056
+----------
+
+> Task :shared_preferences_android:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\HP\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: CA:9F:6F:35:6B:F8:C5:D7:B0:6A:61:C0:CB:BE:CA:28
+SHA1: 2B:FE:BF:32:AB:7A:05:0E:E6:7D:1D:A3:89:5B:A2:62:95:17:0B:CB
+SHA-256: 5B:A9:45:03:40:93:1C:87:AB:29:CA:25:1C:70:4D:67:9A:01:02:1F:FA:C9:8C:BC:46:39:BE:62:83:E6:27:49
+Valid until: samedi 12 f├®vrier 2056
+----------
+
+[Incubating] Problems report is available at: file:///C:/Users/HP/developpementmobile/download_me/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.14/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 38s
+14 actionable tasks: 10 executed, 4 up-to-date
